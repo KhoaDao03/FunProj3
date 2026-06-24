@@ -1,2 +1,9 @@
 .env
 .ipynb_checkpoints/
+
+# Model checkpoints — too large for GitHub (255MB + 510MB)
+takemeter-model/
+
+# Python
+__pycache__/
+*.pyc

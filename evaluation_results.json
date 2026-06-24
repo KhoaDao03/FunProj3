@@ -1,0 +1,13 @@
+{
+  "baseline_accuracy": 1.0,
+  "finetuned_accuracy": 0.8,
+  "improvement": -0.2,
+  "test_set_size": 30,
+  "label_map": {
+    "fundamental_analysis": 0,
+    "market_news_reaction": 1,
+    "speculative_hot_take": 2,
+    "advice_seeking": 3
+  },
+  "model": "distilbert-base-uncased"
+}
